@@ -2,7 +2,7 @@
   "name": "mozprofile",
   "package": "mozprofile",
   "version": "1.0.0",
-  "title": "مكتبة mozprofile — مكتبة mozprofile للغة APL للغة APL",
+  "title": "مكتبة mozprofile للغة APL",
   "description": "مكتبة mozprofile للغة APL. كلمات عربية للغة APL تلف حزمة mozprofile.",
   "entry": "mozprofile_funcs.py",
   "license": "PSF-2.0",
